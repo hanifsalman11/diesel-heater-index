@@ -900,5 +900,16 @@
     "night_l": 3.3,
     "night_ah": 25.4,
     "date": "2026-11-30"
+  },
+  {
+    "heater_name": "Off-Grid Tiny Cabin & Shop (750 Cu Ft) in Freezing Winter (0°F Outdoor)",
+    "slug": "off-grid-tiny-cabin-shop-750-cu-ft-in-freezing-winter-0f-outdoor-kw-fuel-wire-calculator",
+    "title": "Off-Grid Tiny Cabin & Shop (750 Cu Ft) in Freezing Winter (0°F Outdoor) kW/BTU, Fuel Burn, 12V Wire & Altitude Hz Calculator (2026)",
+    "description": "Calculate exact diesel heater output (5.0 kW / 17,060 BTU/hr), 10-hour fuel burn (3.3L / 0.87 gal), 12V battery draw (25.4 Ah/night), E-01 10 AWG wire, and 8,000-ft altitude Hz (3.7 Hz) for Off-Grid Tiny Cabin & Shop (750 Cu Ft) in Freezing Winter (0°F Outdoor).",
+    "kw": 5.0,
+    "btu": 17060,
+    "night_l": 3.3,
+    "night_ah": 25.4,
+    "date": "2026-12-01"
   }
 ]
