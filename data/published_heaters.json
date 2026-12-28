@@ -999,5 +999,38 @@
     "night_l": 3.0,
     "night_ah": 25.4,
     "date": "2026-12-27"
+  },
+  {
+    "heater_name": "Vevor Diesel Heater Bluetooth App",
+    "slug": "vevor-diesel-heater-bluetooth-app-kw-fuel-wire-calculator",
+    "title": "Vevor Diesel Heater Bluetooth App kW/BTU, Fuel Burn, 12V Wire & Altitude Hz Calculator (2026)",
+    "description": "Calculate exact diesel heater output (4.8 kW / 16,380 BTU/hr), 10-hour fuel burn (3.0L / 0.79 gal), 12V battery draw (25.4 Ah/night), E-01 10 AWG wire, and 8,000-ft altitude Hz (3.5 Hz) for Vevor Diesel Heater Bluetooth App.",
+    "kw": 4.8,
+    "btu": 16380,
+    "night_l": 3.0,
+    "night_ah": 25.4,
+    "date": "2026-12-28"
+  },
+  {
+    "heater_name": "Vevor Diesel Heater Run Time",
+    "slug": "vevor-diesel-heater-run-time-kw-fuel-wire-calculator",
+    "title": "Vevor Diesel Heater Run Time kW/BTU, Fuel Burn, 12V Wire & Altitude Hz Calculator (2026)",
+    "description": "Calculate exact diesel heater output (4.8 kW / 16,380 BTU/hr), 10-hour fuel burn (3.0L / 0.79 gal), 12V battery draw (25.4 Ah/night), E-01 10 AWG wire, and 8,000-ft altitude Hz (3.5 Hz) for Vevor Diesel Heater Run Time.",
+    "kw": 4.8,
+    "btu": 16380,
+    "night_l": 3.0,
+    "night_ah": 25.4,
+    "date": "2026-12-28"
+  },
+  {
+    "heater_name": "Vevor Diesel Heater Error Codes",
+    "slug": "vevor-diesel-heater-error-codes-kw-fuel-wire-calculator",
+    "title": "Vevor Diesel Heater Error Codes kW/BTU, Fuel Burn, 12V Wire & Altitude Hz Calculator (2026)",
+    "description": "Calculate exact diesel heater output (4.8 kW / 16,380 BTU/hr), 10-hour fuel burn (3.0L / 0.79 gal), 12V battery draw (25.4 Ah/night), E-01 10 AWG wire, and 8,000-ft altitude Hz (3.5 Hz) for Vevor Diesel Heater Error Codes.",
+    "kw": 4.8,
+    "btu": 16380,
+    "night_l": 3.0,
+    "night_ah": 25.4,
+    "date": "2026-12-28"
   }
 ]
